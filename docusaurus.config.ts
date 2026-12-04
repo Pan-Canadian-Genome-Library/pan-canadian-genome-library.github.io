@@ -122,6 +122,11 @@ const config: Config = {
         isCloseable: false,
       },
     }),  
+    docs: {
+      sidebar: {
+        autoCollapseCategories: true,
+      },
+    },
     footer: {
       style: 'dark',
       logo: {
